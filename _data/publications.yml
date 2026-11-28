@@ -1,16 +1,86 @@
+- title: "Learning from Change: Predictive Models for Incident Prevention in a Regulated IT Environment"
+  authors:
+    - Eileen Kapel
+    - Jan Lennartz
+    - Luis Cruz
+    - Diomidis Spinellis
+    - Arie van Deursen
+  venue: Proceedings - 2026 IEEE/ACM 48th International Conference on Software Engineering, SEIP track
+  doi: 10.1145/3786583.3786876
+  preprint: https://research.tudelft.nl/en/publications/learning-from-change-predictive-models-for-incident-prevention-in/
+  year: 2026
+
+- title: "Message from the Organizers FinanSE 2026"
+  authors:
+    - Sallam Abualhaija
+    - Domenico Bianculli
+    - Eileen Kapel
+  venue: FinanSE '26: Proceedings of the 3rd IEEE/ACM Workshop on Software Engineering Challenges in Financial Firms
+  preprint: https://research.tudelft.nl/en/publications/message-from-the-organizers-finanse-2026/
+  year: 2026
+
+
+
+- title: "Monitoring and Maintaining Machine Learning Models Against Concept Drift in the Context of AIOps Systems"
+  venue: Delft University of Technology
+  authors:
+    - Lorena Poenaru-Olaru
+  journal: Doctoral Thesis
+  thesis: "https://doi.org/10.4233/uuid:f660a994-af79-475c-853b-7edc9d1f8b77 "
+  year: 2026
+
+- title: "Improving the Reliability of Failure Prediction Models through Concept Drift Monitoring"
+  authors:
+    - Lorena Poenaru-Olaru
+    - Luis Cruz
+    - Jan S Rellermeyer
+    - Arie van Deursen
+  venue: IEEE/ACM International Workshop on Deep Learning for Testing and Testing for Deep Learning (DeepTest)
+  doi: 10.1109/DeepTest66595.2025.00006
+  preprint: https://research.tudelft.nl/en/publications/improving-the-reliability-of-failure-prediction-models-through-co/
+  year: 2025
+
+- title: "Prepared for the Unknown: Adapting AIOps Capacity Forecasting Models to Data Changes"
+  authors:
+    - Lorena Poenaru-Olaru
+    - "Wouter Van't Hof"
+    - Adrian Stańdo
+    - Arkadiusz P. Trawiński
+    - Eileen Kapel,
+    - Luis Cruz
+    - Jan S Rellermeyer
+    - Arie van Deursen
+  venue: "Proceedings - 2025 IEEE 36th International Symposium on Software Reliability Engineering, ISSRE 2025"
+  doi: 10.1109/ISSRE66568.2025.00047
+  preprint: https://research.tudelft.nl/en/publications/prepared-for-the-unknown-adapting-aiops-capacity-forecasting-mode/
+  year: 2025
+
+- title: "Sustainable Machine Learning Retraining: Optimizing Energy Efficiency Without Compromising Accuracy"
+  authors:
+    - Lorena Poenaru-Olaru
+    - June Sallou
+    - Luis Cruz
+    - Jan S Rellermeyer
+    - Arie van Deursen
+  venue: "Proceedings - 2025 11th International Conference on ICT for Sustainability, ICT4S 2025"
+  doi: 10.1109/ICT4S68164.2025.00019
+  preprint: https://research.tudelft.nl/en/publications/sustainable-machine-learning-retraining-optimizing-energy-efficie/
+  year: 2025
+
 - title: Modeling Effort Estimation and Planning in Large-Scale Agile Software Development
   authors:
     - Elvan Kula
   venue: Delft University of Technology
-  year: 2025
-  type: PhD thesis
+  journal: Doctoral Thesis
   month: April
-  preprint: https://doi.org/10.4233/uuid:bac03d30-f65e-49f9-9feb-aae8f67122b6
+  thesis: https://doi.org/10.4233/uuid:bac03d30-f65e-49f9-9feb-aae8f67122b6
+  year: 2025
 
 - title: "Living in the Age of AI: Understanding Contextual Factors that Shape Human-AI Decision-Making"
   authors:
     - Sara Salimzadeh
   journal: Doctoral Thesis
+  venue: Delft University of Technology
   thesis: "https://resolver.tudelft.nl/uuid:8eddbb29-47d2-4344-8b93-aef440c1628a"
   year: 2024
 
@@ -18,6 +88,7 @@
   authors:
     - George Siachamis
   journal: Doctoral Thesis
+  venue: Delft University of Technology
   thesis: "https://resolver.tudelft.nl/uuid:7d364f56-d84a-4cb0-84cb-4c317d275373"
   year: 2024
 

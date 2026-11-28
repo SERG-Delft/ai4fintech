@@ -13,7 +13,7 @@ All publications of the AI for Fintech Research are available in (green) open ac
 
 {% for publication in site.data.publications %}
 
-1. {{publication.title}}.
+1. _{{publication.title}}_.
   {%- if publication.author %}
   {{publication.author}}.
   {%- elsif  publication.authors -%}
