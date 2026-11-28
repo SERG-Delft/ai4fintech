@@ -19,15 +19,44 @@
   preprint: https://research.tudelft.nl/en/publications/message-from-the-organizers-finanse-2026/
   year: 2026
 
-
-
 - title: "Monitoring and Maintaining Machine Learning Models Against Concept Drift in the Context of AIOps Systems"
   venue: Delft University of Technology
   authors:
     - Lorena Poenaru-Olaru
   journal: Doctoral Thesis
-  thesis: "https://doi.org/10.4233/uuid:f660a994-af79-475c-853b-7edc9d1f8b77 "
+  thesis: "https://doi.org/10.4233/uuid:f660a994-af79-475c-853b-7edc9d1f8b77"
   year: 2026
+
+- title: "Counterfactual Explanations and Algorithmic Recourse for Trustworthy AI"
+  venue: Delft University of Technology
+  authors:
+    - Patrick Altmeyer
+  journal: Doctoral Thesis
+  thesis: https://research.tudelft.nl/en/publications/counterfactual-explanations-and-algorithmic-recourse-for-trustwor/
+  year: 2026
+
+
+- title: "Conformal Intent Classification and Clarification for Fast and Accurate Intent Recognition"
+  authors:
+    - Floris den Hengst
+    - Ralf Wolter
+    - Patrick Altmeyer
+    - Arda Kaygan
+  venue: "Proceedings of the 2026 IEEE Conference on Secure and Trustworthy Machine Learning (SaTML)"
+  year: 2026
+  preprint: https://research.tudelft.nl/en/publications/counterfactual-training-teaching-models-plausible-and-actionable-/
+
+
+- title: "Counterfactual Training: Teaching Models Plausible and Actionable Explanations"
+  authors:
+    - P. Altmeyer
+    - A.J. Buszydlik
+    - A. van Deursen
+    - C.C.S. Liem
+  venue: "Proceedings of the 2026 IEEE Conference on Secure and Trustworthy Machine Learning (SaTML)"
+  year: 2026
+  preprint: https://research.tudelft.nl/en/publications/counterfactual-training-teaching-models-plausible-and-actionable-/
+
 
 - title: "Improving the Reliability of Failure Prediction Models through Concept Drift Monitoring"
   authors:
@@ -66,6 +95,26 @@
   doi: 10.1109/ICT4S68164.2025.00019
   preprint: https://research.tudelft.nl/en/publications/sustainable-machine-learning-retraining-optimizing-energy-efficie/
   year: 2025
+
+- title: "Natural Language Counterfactual Explanations in Financial Text Classification"
+  authors:
+    - Karol Dobiczek
+    - Patrick Altmeyer
+    - Cynthia CS Liem
+  venue: "Proceedings of the Fourth Workshop on Generation, Evaluation and Metrics (GEM²)"
+  year: 2025
+  preprint: https://research.tudelft.nl/en/publications/natural-language-counterfactual-explanations-in-financial-text-cl/
+
+- title: "Explainable AI in Safety-Critical Contexts: A Case Study in Dutch Social Welfare"
+  authors:
+    - Aleksander Buszydlik
+    - Patrick Altmeyer
+    - Roel Dobbe
+    - Cynthia C.S. Liem
+  venue: "Electronic Participation - 17th IFIP WG 8.5 International Conference, ePart 2025, Proceedings"
+  year: 2025
+  preprint: https://research.tudelft.nl/en/publications/understanding-the-affordances-and-constraints-of-explainable-ai-i/
+
 
 - title: Modeling Effort Estimation and Planning in Large-Scale Agile Software Development
   authors:
@@ -198,6 +247,17 @@
   venue: Proceedings of the AAAI Conference on Artificial Intelligence
   year: 2024
   preprint: "https://arxiv.org/pdf/2312.10648"
+
+- title: "Position: Stop Making Unscientific AGI Performance Claims"
+  authors:
+    - Patrick Altmeyer
+    - Andrew M. Demetriou
+    - Antony Bartlett
+    - Cynthia C.S. Liem
+  venue: International Conference on Machine Learning
+  preprint: https://research.tudelft.nl/en/publications/position-stop-making-unscientific-agi-performance-claims/
+  year: 2024
+
 
 - title: Retrain AI Systems Responsibly! Use Sustainable Concept Drift Adaptation Techniques
   authors:
